@@ -1,0 +1,65 @@
+.titulo {
+    background-color: rgb(104, 20, 80);
+    padding: 2px;
+    color: rgb(224, 224, 238);
+    border-radius: 10px;
+    border-left: 6px solid rgb(187, 100, 158) ;
+    
+
+}
+.titulado {
+    padding: 2px;
+    background-color: rgb(213, 131, 216);
+    color:black;
+    border-radius: 10px;
+    border-bottom: 5px solid rgb(93, 52, 75) ;
+}
+.pasos {
+
+      background-color: rgb(48, 7, 67);
+    padding: 2px;
+    color: rgb(234, 234, 213);
+    border-radius: 10px;
+    border-left: 6px solid rgb(147, 105, 173) ;
+    
+}
+.paseo {
+    padding: 2px;
+    background-color: rgb(146, 109, 168);
+    color:black;
+    border-bottom: 10px solid rebeccapurple ;
+    border-radius: 10px ;
+}
+.contenido {
+    background-color: rgb(156, 40, 132);
+    padding: 2px;
+    color:rgb(195, 213, 204);
+    border-radius: 10px;
+    border: 5px solid rgb(85, 52, 84);
+    margin: 4px;
+
+}
+.conter {
+    background-color: rgb(200, 110, 143);
+    color: rgb(6, 37, 26);
+}
+.bumm {
+    background-color: rgb(124, 42, 89);
+    border-radius: 10px;
+    color:rgb(36, 36, 31);
+    padding: 20px;
+    margin: 0 pxs;
+}
+.bamm {
+    padding: 2px;
+    background-color: rgb(233, 151, 202);
+    color: black;
+    border-radius: 14 px;
+    border-left: 10px solid rgb(40, 32, 39);
+}
+.bay {
+padding: 2px;
+background-color: rgb(112, 49, 171);
+color: beige;
+border-radius: 20px ;
+}
